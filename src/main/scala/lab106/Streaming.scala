@@ -89,7 +89,7 @@ object Streaming {
   /**
    * Enabling state: this allows the job to continuously update a temporary result, i.e., the state
    * NOTICE: you need to either
-   * - create a DIFFERENT directory on S3 to store the checkpoint data
+    * - create a DIFFERENT directory to store the checkpoint data
    * - empty the previous directory
    * Otherwise, the application will re-run the job already checkpointed in the directory
    * @param sc
